@@ -1,0 +1,1572 @@
+[
+  {
+    "ID": "PUB-01",
+    "Portal": "Public website",
+    "Screen": "Homepage",
+    "Desktop frame": "PUB-01-D",
+    "Mobile frame": "PUB-01-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Hero, quote/request CTAs, fleet categories, services, process, gallery and contact footer"
+  },
+  {
+    "ID": "PUB-02",
+    "Portal": "Public website",
+    "Screen": "About CG GROUP",
+    "Desktop frame": "PUB-02-D",
+    "Mobile frame": "PUB-02-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Parent company story, values and approved business information"
+  },
+  {
+    "ID": "PUB-03",
+    "Portal": "Public website",
+    "Screen": "About CG TRANSPORTS",
+    "Desktop frame": "PUB-03-D",
+    "Mobile frame": "PUB-03-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Transport mission, own fleet, operating approach, contact CTA"
+  },
+  {
+    "ID": "PUB-04",
+    "Portal": "Public website",
+    "Screen": "Our services",
+    "Desktop frame": "PUB-04-D",
+    "Mobile frame": "PUB-04-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Filterable service cards, service descriptions and request CTA"
+  },
+  {
+    "ID": "PUB-05",
+    "Portal": "Public website",
+    "Screen": "Service details",
+    "Desktop frame": "PUB-05-D",
+    "Mobile frame": "PUB-05-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Service scope, supported cargo, process, related vehicles and enquiry CTA"
+  },
+  {
+    "ID": "PUB-06",
+    "Portal": "Public website",
+    "Screen": "Our fleet",
+    "Desktop frame": "PUB-06-D",
+    "Mobile frame": "PUB-06-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Vehicle category cards, configurable capacity/body type, availability disclaimer"
+  },
+  {
+    "ID": "PUB-07",
+    "Portal": "Public website",
+    "Screen": "Vehicle details",
+    "Desktop frame": "PUB-07-D",
+    "Mobile frame": "PUB-07-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Photo, capacity, dimensions, body type and request CTA"
+  },
+  {
+    "ID": "PUB-08",
+    "Portal": "Public website",
+    "Screen": "Service areas",
+    "Desktop frame": "PUB-08-D",
+    "Mobile frame": "PUB-08-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Approved coverage list, map placeholder, coverage enquiry"
+  },
+  {
+    "ID": "PUB-09",
+    "Portal": "Public website",
+    "Screen": "Photo gallery",
+    "Desktop frame": "PUB-09-D",
+    "Mobile frame": "PUB-09-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Category filters, accessible photo grid and lightbox"
+  },
+  {
+    "ID": "PUB-10",
+    "Portal": "Public website",
+    "Screen": "Book a vehicle",
+    "Desktop frame": "PUB-10-D",
+    "Mobile frame": "PUB-10-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Approval-based request entry, sign-in or contact, wizard start"
+  },
+  {
+    "ID": "PUB-11",
+    "Portal": "Public website",
+    "Screen": "Request a quotation",
+    "Desktop frame": "PUB-11-D",
+    "Mobile frame": "PUB-11-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Pickup/delivery summary and request wizard entry"
+  },
+  {
+    "ID": "PUB-12",
+    "Portal": "Public website",
+    "Screen": "Track your shipment",
+    "Desktop frame": "PUB-12-D",
+    "Mobile frame": "PUB-12-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Reference input and identity verification before trip data"
+  },
+  {
+    "ID": "PUB-13",
+    "Portal": "Public website",
+    "Screen": "Contact us",
+    "Desktop frame": "PUB-13-D",
+    "Mobile frame": "PUB-13-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Business contacts placeholders, enquiry form, call and optional WhatsApp"
+  },
+  {
+    "ID": "PUB-14",
+    "Portal": "Public website",
+    "Screen": "FAQs",
+    "Desktop frame": "PUB-14-D",
+    "Mobile frame": "PUB-14-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Search, grouped approved answers, AI/help CTA"
+  },
+  {
+    "ID": "PUB-15",
+    "Portal": "Public website",
+    "Screen": "Privacy policy",
+    "Desktop frame": "PUB-15-D",
+    "Mobile frame": "PUB-15-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Readable versioned policy placeholder and contact"
+  },
+  {
+    "ID": "PUB-16",
+    "Portal": "Public website",
+    "Screen": "Terms and conditions",
+    "Desktop frame": "PUB-16-D",
+    "Mobile frame": "PUB-16-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Readable versioned terms placeholder and consent context"
+  },
+  {
+    "ID": "PUB-17",
+    "Portal": "Public website",
+    "Screen": "Cancellation and refund policy",
+    "Desktop frame": "PUB-17-D",
+    "Mobile frame": "PUB-17-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Approved policy placeholder, cancellation and support paths"
+  },
+  {
+    "ID": "AUTH-01",
+    "Portal": "Authentication",
+    "Screen": "Customer login",
+    "Desktop frame": "AUTH-01-D",
+    "Mobile frame": "AUTH-01-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Verified email/mobile, password or OTP, recovery and register"
+  },
+  {
+    "ID": "AUTH-02",
+    "Portal": "Authentication",
+    "Screen": "Customer registration",
+    "Desktop frame": "AUTH-02-D",
+    "Mobile frame": "AUTH-02-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Name, business optional, verified contact, consent"
+  },
+  {
+    "ID": "AUTH-03",
+    "Portal": "Authentication",
+    "Screen": "OTP verification",
+    "Desktop frame": "AUTH-03-D",
+    "Mobile frame": "AUTH-03-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Code input, resend, change contact, expiry and error"
+  },
+  {
+    "ID": "AUTH-04",
+    "Portal": "Authentication",
+    "Screen": "Forgot password",
+    "Desktop frame": "AUTH-04-D",
+    "Mobile frame": "AUTH-04-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Contact input and neutral acknowledgement"
+  },
+  {
+    "ID": "AUTH-05",
+    "Portal": "Authentication",
+    "Screen": "Reset password",
+    "Desktop frame": "AUTH-05-D",
+    "Mobile frame": "AUTH-05-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "New password, confirmation, requirements, success"
+  },
+  {
+    "ID": "AUTH-06",
+    "Portal": "Authentication",
+    "Screen": "Owner and staff login",
+    "Desktop frame": "AUTH-06-D",
+    "Mobile frame": "AUTH-06-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Secure staff sign-in and MFA transition"
+  },
+  {
+    "ID": "AUTH-07",
+    "Portal": "Authentication",
+    "Screen": "Driver login",
+    "Desktop frame": "AUTH-07-D",
+    "Mobile frame": "AUTH-07-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Assigned driver credentials and support"
+  },
+  {
+    "ID": "AUTH-08",
+    "Portal": "Authentication",
+    "Screen": "Multi-factor authentication",
+    "Desktop frame": "AUTH-08-D",
+    "Mobile frame": "AUTH-08-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Authenticator/approved method, recovery option and failure"
+  },
+  {
+    "ID": "CUS-01",
+    "Portal": "Customer portal",
+    "Screen": "Customer dashboard",
+    "Desktop frame": "CUS-01-D",
+    "Mobile frame": "CUS-01-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Own enquiries, quotes needing action, active trips, invoices and quick request"
+  },
+  {
+    "ID": "CUS-02",
+    "Portal": "Customer portal",
+    "Screen": "Create transportation request",
+    "Desktop frame": "CUS-02-D",
+    "Mobile frame": "CUS-02-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Wizard intro, draft continuation and pickup step"
+  },
+  {
+    "ID": "CUS-03",
+    "Portal": "Customer portal",
+    "Screen": "Pickup information",
+    "Desktop frame": "CUS-03-D",
+    "Mobile frame": "CUS-03-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Full address, contact, phone, date/time, saved address"
+  },
+  {
+    "ID": "CUS-04",
+    "Portal": "Customer portal",
+    "Screen": "Delivery information",
+    "Desktop frame": "CUS-04-D",
+    "Mobile frame": "CUS-04-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Full address, recipient, phone, expected delivery date"
+  },
+  {
+    "ID": "CUS-05",
+    "Portal": "Customer portal",
+    "Screen": "Cargo information",
+    "Desktop frame": "CUS-05-D",
+    "Mobile frame": "CUS-05-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Goods type, description, weight, packages, dimensions, handling/loading"
+  },
+  {
+    "ID": "CUS-06",
+    "Portal": "Customer portal",
+    "Screen": "Vehicle selection",
+    "Desktop frame": "CUS-06-D",
+    "Mobile frame": "CUS-06-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Category, capacity, body type, special requirements, guidance"
+  },
+  {
+    "ID": "CUS-07",
+    "Portal": "Customer portal",
+    "Screen": "Review and submit",
+    "Desktop frame": "CUS-07-D",
+    "Mobile frame": "CUS-07-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "All sections, edit links, consent, request not booking warning"
+  },
+  {
+    "ID": "CUS-08",
+    "Portal": "Customer portal",
+    "Screen": "Request successful",
+    "Desktop frame": "CUS-08-D",
+    "Mobile frame": "CUS-08-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Unique enquiry reference, next steps and view enquiry"
+  },
+  {
+    "ID": "CUS-09",
+    "Portal": "Customer portal",
+    "Screen": "My enquiries",
+    "Desktop frame": "CUS-09-D",
+    "Mobile frame": "CUS-09-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Own records, search, filters, status and new request"
+  },
+  {
+    "ID": "CUS-10",
+    "Portal": "Customer portal",
+    "Screen": "Enquiry details",
+    "Desktop frame": "CUS-10-D",
+    "Mobile frame": "CUS-10-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Reference, request summary, status timeline, messages and quote link"
+  },
+  {
+    "ID": "CUS-11",
+    "Portal": "Customer portal",
+    "Screen": "My quotations",
+    "Desktop frame": "CUS-11-D",
+    "Mobile frame": "CUS-11-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Own quote list, expiry, status, amount and review action"
+  },
+  {
+    "ID": "CUS-12",
+    "Portal": "Customer portal",
+    "Screen": "Quotation details",
+    "Desktop frame": "CUS-12-D",
+    "Mobile frame": "CUS-12-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Itemized charges, approved price, expiry, versions, accept/decline/revise"
+  },
+  {
+    "ID": "CUS-13",
+    "Portal": "Customer portal",
+    "Screen": "Request quotation revision",
+    "Desktop frame": "CUS-13-D",
+    "Mobile frame": "CUS-13-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Reason, changed requirements, current quote reference and submit"
+  },
+  {
+    "ID": "CUS-14",
+    "Portal": "Customer portal",
+    "Screen": "My bookings",
+    "Desktop frame": "CUS-14-D",
+    "Mobile frame": "CUS-14-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Own booking cards/table, filters and status"
+  },
+  {
+    "ID": "CUS-15",
+    "Portal": "Customer portal",
+    "Screen": "Booking details",
+    "Desktop frame": "CUS-15-D",
+    "Mobile frame": "CUS-15-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Reference, route, cargo, vehicle permitted details, timeline, invoice and tracking"
+  },
+  {
+    "ID": "CUS-16",
+    "Portal": "Customer portal",
+    "Screen": "Live shipment tracking",
+    "Desktop frame": "CUS-16-D",
+    "Mobile frame": "CUS-16-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Authorized map, last update, route, stale GPS and timeline"
+  },
+  {
+    "ID": "CUS-17",
+    "Portal": "Customer portal",
+    "Screen": "Trip timeline",
+    "Desktop frame": "CUS-17-D",
+    "Mobile frame": "CUS-17-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Chronological pickup, transit and delivery events with timestamps"
+  },
+  {
+    "ID": "CUS-18",
+    "Portal": "Customer portal",
+    "Screen": "Booking cancellation",
+    "Desktop frame": "CUS-18-D",
+    "Mobile frame": "CUS-18-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Reason, policy summary, cancellation request and confirmation"
+  },
+  {
+    "ID": "CUS-19",
+    "Portal": "Customer portal",
+    "Screen": "My invoices",
+    "Desktop frame": "CUS-19-D",
+    "Mobile frame": "CUS-19-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Own invoice list, dates, amount, status and PDF download"
+  },
+  {
+    "ID": "CUS-20",
+    "Portal": "Customer portal",
+    "Screen": "Invoice details",
+    "Desktop frame": "CUS-20-D",
+    "Mobile frame": "CUS-20-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Business/customer details, GST fields TBD, items, totals, payment status, PDF"
+  },
+  {
+    "ID": "CUS-21",
+    "Portal": "Customer portal",
+    "Screen": "Online payment",
+    "Desktop frame": "CUS-21-D",
+    "Mobile frame": "CUS-21-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Invoice balance, amount, gateway handoff, pending state"
+  },
+  {
+    "ID": "CUS-22",
+    "Portal": "Customer portal",
+    "Screen": "Payment successful",
+    "Desktop frame": "CUS-22-D",
+    "Mobile frame": "CUS-22-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Verified transaction reference, amount, receipt and invoice link"
+  },
+  {
+    "ID": "CUS-23",
+    "Portal": "Customer portal",
+    "Screen": "Payment failed",
+    "Desktop frame": "CUS-23-D",
+    "Mobile frame": "CUS-23-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Failure reason safe copy, retry and status check"
+  },
+  {
+    "ID": "CUS-24",
+    "Portal": "Customer portal",
+    "Screen": "Payment history",
+    "Desktop frame": "CUS-24-D",
+    "Mobile frame": "CUS-24-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Transactions, methods, amount, status and receipts"
+  },
+  {
+    "ID": "CUS-25",
+    "Portal": "Customer portal",
+    "Screen": "Customer ledger",
+    "Desktop frame": "CUS-25-D",
+    "Mobile frame": "CUS-25-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Invoices, credits, payments, running balance, statement export"
+  },
+  {
+    "ID": "CUS-26",
+    "Portal": "Customer portal",
+    "Screen": "Messages",
+    "Desktop frame": "CUS-26-D",
+    "Mobile frame": "CUS-26-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Own threads, booking context, composer and attachments"
+  },
+  {
+    "ID": "CUS-27",
+    "Portal": "Customer portal",
+    "Screen": "Notifications",
+    "Desktop frame": "CUS-27-D",
+    "Mobile frame": "CUS-27-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Grouped alerts, read state and deep links"
+  },
+  {
+    "ID": "CUS-28",
+    "Portal": "Customer portal",
+    "Screen": "Saved addresses",
+    "Desktop frame": "CUS-28-D",
+    "Mobile frame": "CUS-28-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Address cards, add/edit/delete, default pickup/delivery"
+  },
+  {
+    "ID": "CUS-29",
+    "Portal": "Customer portal",
+    "Screen": "Personal profile",
+    "Desktop frame": "CUS-29-D",
+    "Mobile frame": "CUS-29-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Name, verified contacts, edit and support"
+  },
+  {
+    "ID": "CUS-30",
+    "Portal": "Customer portal",
+    "Screen": "Business profile",
+    "Desktop frame": "CUS-30-D",
+    "Mobile frame": "CUS-30-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Business name, billing address, GSTIN optional, authorized contacts"
+  },
+  {
+    "ID": "CUS-31",
+    "Portal": "Customer portal",
+    "Screen": "Language and preferences",
+    "Desktop frame": "CUS-31-D",
+    "Mobile frame": "CUS-31-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Locale, notification choices and save"
+  },
+  {
+    "ID": "CUS-32",
+    "Portal": "Customer portal",
+    "Screen": "Help and support",
+    "Desktop frame": "CUS-32-D",
+    "Mobile frame": "CUS-32-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "FAQ, contact, enquiry and escalation"
+  },
+  {
+    "ID": "CUS-33",
+    "Portal": "Customer portal",
+    "Screen": "AI assistant",
+    "Desktop frame": "CUS-33-D",
+    "Mobile frame": "CUS-33-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Chat, suggested tasks, structured intake, approval notice and human escalation"
+  },
+  {
+    "ID": "ADM-01",
+    "Portal": "Owner portal",
+    "Screen": "Executive dashboard",
+    "Desktop frame": "ADM-01-D",
+    "Mobile frame": "ADM-01-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Customers, enquiries, pending quotes, bookings, trips, finance and alerts"
+  },
+  {
+    "ID": "ADM-02",
+    "Portal": "Owner portal",
+    "Screen": "Operations dashboard",
+    "Desktop frame": "ADM-02-D",
+    "Mobile frame": "ADM-02-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Dispatch queue, fleet availability, delays and active trips"
+  },
+  {
+    "ID": "ADM-03",
+    "Portal": "Owner portal",
+    "Screen": "Financial dashboard",
+    "Desktop frame": "ADM-03-D",
+    "Mobile frame": "ADM-03-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Invoiced, verified receipts, outstanding, trends and aging"
+  },
+  {
+    "ID": "ADM-04",
+    "Portal": "Owner portal",
+    "Screen": "Enquiry management",
+    "Desktop frame": "ADM-04-D",
+    "Mobile frame": "ADM-04-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Queue, filters, assigned staff and review action"
+  },
+  {
+    "ID": "ADM-05",
+    "Portal": "Owner portal",
+    "Screen": "Enquiry details",
+    "Desktop frame": "ADM-05-D",
+    "Mobile frame": "ADM-05-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Full request, cargo, route, availability check and create quote"
+  },
+  {
+    "ID": "ADM-06",
+    "Portal": "Owner portal",
+    "Screen": "Create quotation",
+    "Desktop frame": "ADM-06-D",
+    "Mobile frame": "ADM-06-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Rate source, line items, extras, tax placeholder, draft and approve/send"
+  },
+  {
+    "ID": "ADM-07",
+    "Portal": "Owner portal",
+    "Screen": "Quotation management",
+    "Desktop frame": "ADM-07-D",
+    "Mobile frame": "ADM-07-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Status, versions, customer, expiry, filter and actions"
+  },
+  {
+    "ID": "ADM-08",
+    "Portal": "Owner portal",
+    "Screen": "Quotation version history",
+    "Desktop frame": "ADM-08-D",
+    "Mobile frame": "ADM-08-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Immutable versions, changes, author and timestamps"
+  },
+  {
+    "ID": "ADM-09",
+    "Portal": "Owner portal",
+    "Screen": "Booking management",
+    "Desktop frame": "ADM-09-D",
+    "Mobile frame": "ADM-09-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Status table, filters, customer, vehicle and actions"
+  },
+  {
+    "ID": "ADM-10",
+    "Portal": "Owner portal",
+    "Screen": "Booking details",
+    "Desktop frame": "ADM-10-D",
+    "Mobile frame": "ADM-10-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Full booking, timeline, quotation, assignment, documents and permitted actions"
+  },
+  {
+    "ID": "ADM-11",
+    "Portal": "Owner portal",
+    "Screen": "Create manual booking",
+    "Desktop frame": "ADM-11-D",
+    "Mobile frame": "ADM-11-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Customer lookup, request details, quotation approval and confirmation"
+  },
+  {
+    "ID": "ADM-12",
+    "Portal": "Owner portal",
+    "Screen": "Vehicle and driver assignment",
+    "Desktop frame": "ADM-12-D",
+    "Mobile frame": "ADM-12-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Eligible vehicle/driver, conflict checks and assign confirmation"
+  },
+  {
+    "ID": "ADM-13",
+    "Portal": "Owner portal",
+    "Screen": "Dispatch management",
+    "Desktop frame": "ADM-13-D",
+    "Mobile frame": "ADM-13-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Ready queue, scheduled pickups, assignment and dispatch"
+  },
+  {
+    "ID": "ADM-14",
+    "Portal": "Owner portal",
+    "Screen": "Live fleet tracking",
+    "Desktop frame": "ADM-14-D",
+    "Mobile frame": "ADM-14-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Fleet map, filters, last update, stale devices and trip panel"
+  },
+  {
+    "ID": "ADM-15",
+    "Portal": "Owner portal",
+    "Screen": "Trip details",
+    "Desktop frame": "ADM-15-D",
+    "Mobile frame": "ADM-15-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Route, vehicle/driver, milestones, GPS freshness and evidence"
+  },
+  {
+    "ID": "ADM-16",
+    "Portal": "Owner portal",
+    "Screen": "Delivery management",
+    "Desktop frame": "ADM-16-D",
+    "Mobile frame": "ADM-16-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Pending delivery, proof, exceptions and completion"
+  },
+  {
+    "ID": "ADM-17",
+    "Portal": "Owner portal",
+    "Screen": "Cancellation management",
+    "Desktop frame": "ADM-17-D",
+    "Mobile frame": "ADM-17-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Requests, reason, policy, approval and audit"
+  },
+  {
+    "ID": "ADM-18",
+    "Portal": "Owner portal",
+    "Screen": "Customer directory",
+    "Desktop frame": "ADM-18-D",
+    "Mobile frame": "ADM-18-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Search, customer type, status, outstanding and detail"
+  },
+  {
+    "ID": "ADM-19",
+    "Portal": "Owner portal",
+    "Screen": "Customer details",
+    "Desktop frame": "ADM-19-D",
+    "Mobile frame": "ADM-19-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Profile, contacts, addresses, own business records and ledger"
+  },
+  {
+    "ID": "ADM-20",
+    "Portal": "Owner portal",
+    "Screen": "Customer ledger",
+    "Desktop frame": "ADM-20-D",
+    "Mobile frame": "ADM-20-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Entries, allocations, outstanding, statement and audit"
+  },
+  {
+    "ID": "ADM-21",
+    "Portal": "Owner portal",
+    "Screen": "Fleet directory",
+    "Desktop frame": "ADM-21-D",
+    "Mobile frame": "ADM-21-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Registration, category, availability, capacity, search and add"
+  },
+  {
+    "ID": "ADM-22",
+    "Portal": "Owner portal",
+    "Screen": "Add vehicle",
+    "Desktop frame": "ADM-22-D",
+    "Mobile frame": "ADM-22-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Registration, category, dimensions, payload, body, photo, documents"
+  },
+  {
+    "ID": "ADM-23",
+    "Portal": "Owner portal",
+    "Screen": "Edit vehicle",
+    "Desktop frame": "ADM-23-D",
+    "Mobile frame": "ADM-23-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Editable vehicle data, change history and save"
+  },
+  {
+    "ID": "ADM-24",
+    "Portal": "Owner portal",
+    "Screen": "Vehicle details",
+    "Desktop frame": "ADM-24-D",
+    "Mobile frame": "ADM-24-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Photos, capacity, documents, driver, GPS and bookings"
+  },
+  {
+    "ID": "ADM-25",
+    "Portal": "Owner portal",
+    "Screen": "Vehicle categories",
+    "Desktop frame": "ADM-25-D",
+    "Mobile frame": "ADM-25-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Configurable category, capacity fields and active state"
+  },
+  {
+    "ID": "ADM-26",
+    "Portal": "Owner portal",
+    "Screen": "Vehicle documents",
+    "Desktop frame": "ADM-26-D",
+    "Mobile frame": "ADM-26-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Private documents, expiry, upload and access"
+  },
+  {
+    "ID": "ADM-27",
+    "Portal": "Owner portal",
+    "Screen": "Maintenance management",
+    "Desktop frame": "ADM-27-D",
+    "Mobile frame": "ADM-27-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Schedule, service records, status and availability impact"
+  },
+  {
+    "ID": "ADM-28",
+    "Portal": "Owner portal",
+    "Screen": "Driver directory",
+    "Desktop frame": "ADM-28-D",
+    "Mobile frame": "ADM-28-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Driver name, availability, assignment and filter"
+  },
+  {
+    "ID": "ADM-29",
+    "Portal": "Owner portal",
+    "Screen": "Add driver",
+    "Desktop frame": "ADM-29-D",
+    "Mobile frame": "ADM-29-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Contact, licence, documents, account and authorization"
+  },
+  {
+    "ID": "ADM-30",
+    "Portal": "Owner portal",
+    "Screen": "Driver details",
+    "Desktop frame": "ADM-30-D",
+    "Mobile frame": "ADM-30-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Licence, assigned vehicle/trips, status and history"
+  },
+  {
+    "ID": "ADM-31",
+    "Portal": "Owner portal",
+    "Screen": "Driver assignments",
+    "Desktop frame": "ADM-31-D",
+    "Mobile frame": "ADM-31-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Schedule, availability and conflicts"
+  },
+  {
+    "ID": "ADM-32",
+    "Portal": "Owner portal",
+    "Screen": "Rate card management",
+    "Desktop frame": "ADM-32-D",
+    "Mobile frame": "ADM-32-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Versioned per-km/base charges, effective dates and approval"
+  },
+  {
+    "ID": "ADM-33",
+    "Portal": "Owner portal",
+    "Screen": "Route pricing",
+    "Desktop frame": "ADM-33-D",
+    "Mobile frame": "ADM-33-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Fixed route rates, vehicle category and effective dates"
+  },
+  {
+    "ID": "ADM-34",
+    "Portal": "Owner portal",
+    "Screen": "Additional charges",
+    "Desktop frame": "ADM-34-D",
+    "Mobile frame": "ADM-34-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Loading, waiting, toll, permit and configured rules"
+  },
+  {
+    "ID": "ADM-35",
+    "Portal": "Owner portal",
+    "Screen": "Invoice management",
+    "Desktop frame": "ADM-35-D",
+    "Mobile frame": "ADM-35-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Invoice number, customer, amount, status, filter and create"
+  },
+  {
+    "ID": "ADM-36",
+    "Portal": "Owner portal",
+    "Screen": "Create invoice",
+    "Desktop frame": "ADM-36-D",
+    "Mobile frame": "ADM-36-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Booking reference, bill-to, items, tax settings and preview"
+  },
+  {
+    "ID": "ADM-37",
+    "Portal": "Owner portal",
+    "Screen": "Invoice details",
+    "Desktop frame": "ADM-37-D",
+    "Mobile frame": "ADM-37-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "PDF preview, charges, status, payment allocations and correction"
+  },
+  {
+    "ID": "ADM-38",
+    "Portal": "Owner portal",
+    "Screen": "Credit and debit notes",
+    "Desktop frame": "ADM-38-D",
+    "Mobile frame": "ADM-38-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Linked invoice, reason, amount, approval and audit"
+  },
+  {
+    "ID": "ADM-39",
+    "Portal": "Owner portal",
+    "Screen": "Payment management",
+    "Desktop frame": "ADM-39-D",
+    "Mobile frame": "ADM-39-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Online/offline records, verified/pending/failed status"
+  },
+  {
+    "ID": "ADM-40",
+    "Portal": "Owner portal",
+    "Screen": "Record offline payment",
+    "Desktop frame": "ADM-40-D",
+    "Mobile frame": "ADM-40-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Invoice, date, amount, method, reference, evidence and verification"
+  },
+  {
+    "ID": "ADM-41",
+    "Portal": "Owner portal",
+    "Screen": "Payment reconciliation",
+    "Desktop frame": "ADM-41-D",
+    "Mobile frame": "ADM-41-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Gateway vs ledger, unmatched transactions and review"
+  },
+  {
+    "ID": "ADM-42",
+    "Portal": "Owner portal",
+    "Screen": "Outstanding payments",
+    "Desktop frame": "ADM-42-D",
+    "Mobile frame": "ADM-42-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Aging, customer balance, filters and reminders"
+  },
+  {
+    "ID": "ADM-43",
+    "Portal": "Owner portal",
+    "Screen": "Customer inbox",
+    "Desktop frame": "ADM-43-D",
+    "Mobile frame": "ADM-43-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Thread queue, booking context, unread and assignment"
+  },
+  {
+    "ID": "ADM-44",
+    "Portal": "Owner portal",
+    "Screen": "Conversation details",
+    "Desktop frame": "ADM-44-D",
+    "Mobile frame": "ADM-44-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Thread, customer context, attachments and reply"
+  },
+  {
+    "ID": "ADM-45",
+    "Portal": "Owner portal",
+    "Screen": "Notifications",
+    "Desktop frame": "ADM-45-D",
+    "Mobile frame": "ADM-45-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "New enquiry, cancellation, overdue and system alerts"
+  },
+  {
+    "ID": "ADM-46",
+    "Portal": "Owner portal",
+    "Screen": "Booking analytics",
+    "Desktop frame": "ADM-46-D",
+    "Mobile frame": "ADM-46-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Period, funnel, statuses, conversion and export"
+  },
+  {
+    "ID": "ADM-47",
+    "Portal": "Owner portal",
+    "Screen": "Financial reports",
+    "Desktop frame": "ADM-47-D",
+    "Mobile frame": "ADM-47-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Invoiced, receipts, outstanding, period and export"
+  },
+  {
+    "ID": "ADM-48",
+    "Portal": "Owner portal",
+    "Screen": "Fleet utilization reports",
+    "Desktop frame": "ADM-48-D",
+    "Mobile frame": "ADM-48-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Vehicle usage, availability, downtime and period"
+  },
+  {
+    "ID": "ADM-49",
+    "Portal": "Owner portal",
+    "Screen": "Customer reports",
+    "Desktop frame": "ADM-49-D",
+    "Mobile frame": "ADM-49-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Customer activity, bookings and balances with permissions"
+  },
+  {
+    "ID": "ADM-50",
+    "Portal": "Owner portal",
+    "Screen": "Export reports",
+    "Desktop frame": "ADM-50-D",
+    "Mobile frame": "ADM-50-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Report type, filters, CSV/XLSX/PDF and export status"
+  },
+  {
+    "ID": "CMS-01",
+    "Portal": "Branding studio",
+    "Screen": "Branding dashboard",
+    "Desktop frame": "CMS-01-D",
+    "Mobile frame": "CMS-01-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Current logo, hero, gallery, drafts and publish status"
+  },
+  {
+    "ID": "CMS-02",
+    "Portal": "Branding studio",
+    "Screen": "Logo management",
+    "Desktop frame": "CMS-02-D",
+    "Mobile frame": "CMS-02-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Upload, preview placements, replace/remove and restore"
+  },
+  {
+    "ID": "CMS-03",
+    "Portal": "Branding studio",
+    "Screen": "Mobile logo management",
+    "Desktop frame": "CMS-03-D",
+    "Mobile frame": "CMS-03-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Compact logo, mobile preview and version"
+  },
+  {
+    "ID": "CMS-04",
+    "Portal": "Branding studio",
+    "Screen": "Media library",
+    "Desktop frame": "CMS-04-D",
+    "Mobile frame": "CMS-04-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Grid/list, search, filters, file type, size, dimensions and usage"
+  },
+  {
+    "ID": "CMS-05",
+    "Portal": "Branding studio",
+    "Screen": "Upload media",
+    "Desktop frame": "CMS-05-D",
+    "Mobile frame": "CMS-05-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Drop zone, multi-upload, progress, validation and metadata"
+  },
+  {
+    "ID": "CMS-06",
+    "Portal": "Branding studio",
+    "Screen": "Edit media details",
+    "Desktop frame": "CMS-06-D",
+    "Mobile frame": "CMS-06-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Title, caption, description, alt text, placement and replace"
+  },
+  {
+    "ID": "CMS-07",
+    "Portal": "Branding studio",
+    "Screen": "Homepage banner management",
+    "Desktop frame": "CMS-07-D",
+    "Mobile frame": "CMS-07-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Desktop/mobile assets, positioning, overlay and preview"
+  },
+  {
+    "ID": "CMS-08",
+    "Portal": "Branding studio",
+    "Screen": "Section background management",
+    "Desktop frame": "CMS-08-D",
+    "Mobile frame": "CMS-08-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Section selector, image, cover/center, overlay and preview"
+  },
+  {
+    "ID": "CMS-09",
+    "Portal": "Branding studio",
+    "Screen": "Gallery management",
+    "Desktop frame": "CMS-09-D",
+    "Mobile frame": "CMS-09-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Reorder, hide/publish, captions and delete"
+  },
+  {
+    "ID": "CMS-10",
+    "Portal": "Branding studio",
+    "Screen": "Website page editor",
+    "Desktop frame": "CMS-10-D",
+    "Mobile frame": "CMS-10-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Page sections, content, draft and preview"
+  },
+  {
+    "ID": "CMS-11",
+    "Portal": "Branding studio",
+    "Screen": "Service content management",
+    "Desktop frame": "CMS-11-D",
+    "Mobile frame": "CMS-11-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Service cards, details, images and publication"
+  },
+  {
+    "ID": "CMS-12",
+    "Portal": "Branding studio",
+    "Screen": "Contact information editor",
+    "Desktop frame": "CMS-12-D",
+    "Mobile frame": "CMS-12-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Phone, email, address placeholders, preview and publish"
+  },
+  {
+    "ID": "CMS-13",
+    "Portal": "Branding studio",
+    "Screen": "Navigation management",
+    "Desktop frame": "CMS-13-D",
+    "Mobile frame": "CMS-13-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Menu order, link targets and visibility"
+  },
+  {
+    "ID": "CMS-14",
+    "Portal": "Branding studio",
+    "Screen": "Desktop preview",
+    "Desktop frame": "CMS-14-D",
+    "Mobile frame": "CMS-14-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "1440 reference preview with draft/published indicator"
+  },
+  {
+    "ID": "CMS-15",
+    "Portal": "Branding studio",
+    "Screen": "Mobile preview",
+    "Desktop frame": "CMS-15-D",
+    "Mobile frame": "CMS-15-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "390 reference preview with draft/published indicator"
+  },
+  {
+    "ID": "CMS-16",
+    "Portal": "Branding studio",
+    "Screen": "Drafts and publishing",
+    "Desktop frame": "CMS-16-D",
+    "Mobile frame": "CMS-16-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Changed sections, validation, publish confirmation"
+  },
+  {
+    "ID": "CMS-17",
+    "Portal": "Branding studio",
+    "Screen": "Version history and restore",
+    "Desktop frame": "CMS-17-D",
+    "Mobile frame": "CMS-17-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Versions, author, timestamps, compare and restore"
+  },
+  {
+    "ID": "CMS-18",
+    "Portal": "Branding studio",
+    "Screen": "Invoice branding",
+    "Desktop frame": "CMS-18-D",
+    "Mobile frame": "CMS-18-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Logo placement, business fields and PDF preview"
+  },
+  {
+    "ID": "CMS-19",
+    "Portal": "Branding studio",
+    "Screen": "Language content management",
+    "Desktop frame": "CMS-19-D",
+    "Mobile frame": "CMS-19-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Locale selector, translations, completeness and draft"
+  },
+  {
+    "ID": "DRV-01",
+    "Portal": "Driver portal",
+    "Screen": "Driver dashboard",
+    "Desktop frame": "DRV-01-D",
+    "Mobile frame": "DRV-01-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Assigned trip, next stop, status and support"
+  },
+  {
+    "ID": "DRV-02",
+    "Portal": "Driver portal",
+    "Screen": "Assigned trips",
+    "Desktop frame": "DRV-02-D",
+    "Mobile frame": "DRV-02-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Upcoming/current/completed assigned trip cards"
+  },
+  {
+    "ID": "DRV-03",
+    "Portal": "Driver portal",
+    "Screen": "Trip details",
+    "Desktop frame": "DRV-03-D",
+    "Mobile frame": "DRV-03-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Permitted cargo/contact, route, schedule and milestones"
+  },
+  {
+    "ID": "DRV-04",
+    "Portal": "Driver portal",
+    "Screen": "Pickup confirmation",
+    "Desktop frame": "DRV-04-D",
+    "Mobile frame": "DRV-04-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Checklist, timestamp, evidence and confirm"
+  },
+  {
+    "ID": "DRV-05",
+    "Portal": "Driver portal",
+    "Screen": "Trip navigation",
+    "Desktop frame": "DRV-05-D",
+    "Mobile frame": "DRV-05-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Route, next stop, external navigation and location status"
+  },
+  {
+    "ID": "DRV-06",
+    "Portal": "Driver portal",
+    "Screen": "Update trip status",
+    "Desktop frame": "DRV-06-D",
+    "Mobile frame": "DRV-06-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Permitted milestone, reason, offline queue and confirm"
+  },
+  {
+    "ID": "DRV-07",
+    "Portal": "Driver portal",
+    "Screen": "Delivery confirmation",
+    "Desktop frame": "DRV-07-D",
+    "Mobile frame": "DRV-07-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Recipient, timestamp, exceptions and confirmation"
+  },
+  {
+    "ID": "DRV-08",
+    "Portal": "Driver portal",
+    "Screen": "Proof of delivery",
+    "Desktop frame": "DRV-08-D",
+    "Mobile frame": "DRV-08-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Photo/document upload, progress and verification status"
+  },
+  {
+    "ID": "DRV-09",
+    "Portal": "Driver portal",
+    "Screen": "Trip history",
+    "Desktop frame": "DRV-09-D",
+    "Mobile frame": "DRV-09-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Own completed trips, date filters and details"
+  },
+  {
+    "ID": "DRV-10",
+    "Portal": "Driver portal",
+    "Screen": "Driver profile",
+    "Desktop frame": "DRV-10-D",
+    "Mobile frame": "DRV-10-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Own contact, licence status and support"
+  },
+  {
+    "ID": "DRV-11",
+    "Portal": "Driver portal",
+    "Screen": "Notifications",
+    "Desktop frame": "DRV-11-D",
+    "Mobile frame": "DRV-11-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Assigned trip updates and alerts"
+  },
+  {
+    "ID": "DRV-12",
+    "Portal": "Driver portal",
+    "Screen": "Emergency and support",
+    "Desktop frame": "DRV-12-D",
+    "Mobile frame": "DRV-12-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Call authorized support, incident report, safe stop reminder"
+  },
+  {
+    "ID": "SYS-01",
+    "Portal": "AI and administration",
+    "Screen": "AI administration dashboard",
+    "Desktop frame": "SYS-01-D",
+    "Mobile frame": "SYS-01-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Usage, approved knowledge, escalations and summaries"
+  },
+  {
+    "ID": "SYS-02",
+    "Portal": "AI and administration",
+    "Screen": "AI knowledge base",
+    "Desktop frame": "SYS-02-D",
+    "Mobile frame": "SYS-02-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Approved articles, sources, status and edit"
+  },
+  {
+    "ID": "SYS-03",
+    "Portal": "AI and administration",
+    "Screen": "FAQ management",
+    "Desktop frame": "SYS-03-D",
+    "Mobile frame": "SYS-03-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Question, answer, locale, approval and publish"
+  },
+  {
+    "ID": "SYS-04",
+    "Portal": "AI and administration",
+    "Screen": "AI conversations",
+    "Desktop frame": "SYS-04-D",
+    "Mobile frame": "SYS-04-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Authorized logs, redacted content, filter and review"
+  },
+  {
+    "ID": "SYS-05",
+    "Portal": "AI and administration",
+    "Screen": "AI configuration",
+    "Desktop frame": "SYS-05-D",
+    "Mobile frame": "SYS-05-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Allowed tools, model placeholder, restrictions and escalation"
+  },
+  {
+    "ID": "SYS-06",
+    "Portal": "AI and administration",
+    "Screen": "Staff management",
+    "Desktop frame": "SYS-06-D",
+    "Mobile frame": "SYS-06-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Staff directory, invite, status and assigned roles"
+  },
+  {
+    "ID": "SYS-07",
+    "Portal": "AI and administration",
+    "Screen": "Roles and permissions",
+    "Desktop frame": "SYS-07-D",
+    "Mobile frame": "SYS-07-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Role matrix, scoped access, confirm changes"
+  },
+  {
+    "ID": "SYS-08",
+    "Portal": "AI and administration",
+    "Screen": "Audit logs",
+    "Desktop frame": "SYS-08-D",
+    "Mobile frame": "SYS-08-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Actor, action, entity, timestamp and filters"
+  },
+  {
+    "ID": "SYS-09",
+    "Portal": "AI and administration",
+    "Screen": "Business settings",
+    "Desktop frame": "SYS-09-D",
+    "Mobile frame": "SYS-09-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Company details, contacts, operating settings and save"
+  },
+  {
+    "ID": "SYS-10",
+    "Portal": "AI and administration",
+    "Screen": "Tax and invoice settings",
+    "Desktop frame": "SYS-10-D",
+    "Mobile frame": "SYS-10-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "GST configuration placeholders, numbering and professional review"
+  },
+  {
+    "ID": "SYS-11",
+    "Portal": "AI and administration",
+    "Screen": "Payment gateway settings",
+    "Desktop frame": "SYS-11-D",
+    "Mobile frame": "SYS-11-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Provider placeholder, masked credentials, test and status"
+  },
+  {
+    "ID": "SYS-12",
+    "Portal": "AI and administration",
+    "Screen": "GPS integration settings",
+    "Desktop frame": "SYS-12-D",
+    "Mobile frame": "SYS-12-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Provider/device mapping, freshness threshold and test"
+  },
+  {
+    "ID": "SYS-13",
+    "Portal": "AI and administration",
+    "Screen": "Notification settings",
+    "Desktop frame": "SYS-13-D",
+    "Mobile frame": "SYS-13-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Channels, event templates, locale and test"
+  },
+  {
+    "ID": "SYS-14",
+    "Portal": "AI and administration",
+    "Screen": "Language settings",
+    "Desktop frame": "SYS-14-D",
+    "Mobile frame": "SYS-14-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Enabled locales, default, fallback and completeness"
+  },
+  {
+    "ID": "SYS-15",
+    "Portal": "AI and administration",
+    "Screen": "Security settings",
+    "Desktop frame": "SYS-15-D",
+    "Mobile frame": "SYS-15-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "MFA, session rules, access and audit"
+  },
+  {
+    "ID": "SYS-16",
+    "Portal": "AI and administration",
+    "Screen": "Backup and recovery",
+    "Desktop frame": "SYS-16-D",
+    "Mobile frame": "SYS-16-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Backup status, last test, restore confirmation and audit"
+  },
+  {
+    "ID": "SYS-17",
+    "Portal": "AI and administration",
+    "Screen": "Integration health",
+    "Desktop frame": "SYS-17-D",
+    "Mobile frame": "SYS-17-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Maps, GPS, payments, AI, notifications status and retry"
+  },
+  {
+    "ID": "SYS-18",
+    "Portal": "AI and administration",
+    "Screen": "System activity",
+    "Desktop frame": "SYS-18-D",
+    "Mobile frame": "SYS-18-M",
+    "Desktop status": "Not generated",
+    "Mobile status": "Not generated",
+    "Requirements": "Events, background jobs, errors and filters"
+  }
+]
