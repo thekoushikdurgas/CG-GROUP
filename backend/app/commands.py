@@ -126,3 +126,15 @@ for operation in ("send", "accept", "decline", "confirm", "request-revision"):
 @router.post("/bookings/{id}/request-cancellation")
 def request_cancellation(id: UUID, data: Cancellation, key: Key, db=Database):
     return run(db, "request-cancellation", id, key, data)
+
+class Assign(Revision):
+    vehicle_id: UUID
+    driver_id: UUID
+    start_at: AwareDatetime
+    end_at: AwareDatetime
+
+
+@router.post("/bookings/{id}/assign", status_code=201)
+def assign(id: UUID, data: Assign, key: Key, db=Database):
+    payload = Jsonb(data.model_dump(mode="json"))
+    return db.execute("SELECT cg.assign_booking(%s,%s,%s) AS result", (id, key, payload)).fetchone()["result"]
