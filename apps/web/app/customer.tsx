@@ -22,7 +22,7 @@ export default function Customer(props:Props){
  return <section className="workspace">
    <div className="line"><span>Customer workspace</span>{account&&<button className="plain" onClick={leave}>{account.display_name} · Disconnect</button>}</div>
    <h1>{props.title}</h1>
-   {account?<Workflow {...props}/>:<Connection/>}
+   {account?.roles.includes('customer')?<Workflow {...props}/>:<Connection/>}
  </section>
 }
 

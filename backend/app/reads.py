@@ -86,6 +86,13 @@ def register(resource, fields):
             row["milestones"] = db.execute(
                 "SELECT * FROM cg.trip_milestones(%s)", (id,)
             ).fetchall()
+            if db.execute("SELECT cg.has_role('driver') AS allowed").fetchone()["allowed"]:
+                assignment = db.execute("""
+                    SELECT id FROM cg.assignments
+                    WHERE trip_id=%s AND driver_id=cg.actor() AND revoked_at IS NULL
+                """, (id,)).fetchone()
+                if assignment:
+                    row["assignment_id"] = assignment["id"]
         return {k: v for k, v in row.items() if v is not None or k in fields.split(",")}
 
 

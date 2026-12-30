@@ -138,3 +138,32 @@ class Assign(Revision):
 def assign(id: UUID, data: Assign, key: Key, db=Database):
     payload = Jsonb(data.model_dump(mode="json"))
     return db.execute("SELECT cg.assign_booking(%s,%s,%s) AS result", (id, key, payload)).fetchone()["result"]
+
+class Milestone(Revision):
+    assignment_id: UUID
+    event_key: UUID
+    occurred_at: AwareDatetime
+
+
+class Pickup(Milestone):
+    checklist: list[Text] = Field(min_length=1, max_length=100)
+    evidence_id: UUID
+
+
+class Delivery(Milestone):
+    recipient: Text
+    exceptions: list[Text] = Field(max_length=100)
+
+
+def register_milestone(operation, model):
+    @router.post("/trips/{id}/" + operation, name="trip_" + operation)
+    def action(id: UUID, data: model, key: Key, db=Database):
+        payload = Jsonb(data.model_dump(mode="json"))
+        return db.execute(
+            "SELECT cg.record_trip_milestone(%s,%s,%s,%s) AS result",
+            (id, operation, key, payload),
+        ).fetchone()["result"]
+
+
+for operation, model in (("pickup", Pickup), ("start", Milestone), ("deliver", Delivery)):
+    register_milestone(operation, model)

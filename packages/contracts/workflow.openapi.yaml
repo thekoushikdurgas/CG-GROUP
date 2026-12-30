@@ -1555,6 +1555,10 @@ paths:
                   booking_id:
                     type: string
                     format: uuid
+                  assignment_id:
+                    type: string
+                    format: uuid
+                    description: Current assignment ID, visible only to its driver.
                   milestones:
                     type: array
                     items:
